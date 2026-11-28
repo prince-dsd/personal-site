@@ -1,4 +1,5 @@
 import { nav, navIds, links, repos, work, career, bench } from "./data";
+import Image from "next/image";
 
 // 53 weeks x 7 days contribution grid; 43 contributions, ending Nov 23–25
 function buildGrid() {
@@ -37,16 +38,18 @@ export default function Page() {
       </nav>
 
       <main id="top" className="wrap">
-        <div className="pc">~/prince $ whoami</div>
-        <h1>Prince Kumar</h1>
-        <p className="tag">Full‑stack software engineer focused on backend and systems</p>
-        <p className="bio">He is a full-stack software engineer (Node.js/TypeScript) with ~7 years building B2B SaaS and streaming systems. He is experienced in backend architecture, performance tuning, distributed file sync, and CI/CD on cloud platforms.</p>
-        <div className="links">{links.map((l, i) => <a key={i} href={l.href} target="_blank" rel="noreferrer">{l.label}</a>)}</div>
+        <div className="intro reveal">
+          <div className="pc">~/prince $ whoami</div>
+          <h1>Prince <span>Kumar</span></h1>
+          <p className="tag">Full‑stack software engineer focused on backend and systems</p>
+          <p className="bio">He is a full-stack software engineer (Node.js/TypeScript) with ~7 years building B2B SaaS and streaming systems. He is experienced in backend architecture, performance tuning, distributed file sync, and CI/CD on cloud platforms.</p>
+          <div className="links">{links.map((l, i) => <a key={i} href={l.href} target="_blank" rel="noreferrer">{l.label}</a>)}</div>
+        </div>
 
-        <div className="term">
+        <div className="term reveal">
           <div className="bar"><b className="r" /><b className="y" /><b className="g" /><span>prince — zsh</span></div>
           <div className="neo">
-            <div className="photo" role="img" aria-label="Prince Kumar">PK</div>
+            <Image className="photo" src="/photogit.png" alt="Prince Kumar" width={640} height={640} priority />
             <dl>
               <dt className="hd"><span className="u">prince</span>@<span className="u">91squarefeet</span></dt>
               <dd className="rule">───────────────────</dd>
@@ -61,7 +64,7 @@ export default function Page() {
           </div>
         </div>
 
-        <section id="activity">
+        <section id="activity" className="reveal">
           <Prompt n="01" cmd="git log --since=1.year | wc -l" />
           <h2><span className="big">43</span>contributions in the last year</h2>
           <a className="gh" href="https://github.com/prince-dsd" target="_blank" rel="noreferrer">@prince-dsd</a>
@@ -78,7 +81,7 @@ export default function Page() {
           </div>
         </section>
 
-        <section id="repos">
+        <section id="repos" className="reveal">
           <Prompt n="02" cmd="gh repo list --sort stars --limit 6" />
           <h2>Pinned repositories</h2>
           <div className="cards">
@@ -92,7 +95,7 @@ export default function Page() {
           </div>
         </section>
 
-        <section id="work">
+        <section id="work" className="reveal">
           <Prompt n="03" cmd="open ./work" />
           <h2>Selected work</h2>
           <div className="cards four">
@@ -105,7 +108,7 @@ export default function Page() {
           </div>
         </section>
 
-        <section id="journey">
+        <section id="journey" className="reveal">
           <Prompt n="04" cmd="git log --graph --first-parent career" />
           <h2>Career</h2>
           <ol className="log">
@@ -119,7 +122,7 @@ export default function Page() {
           </ol>
         </section>
 
-        <section id="wins">
+        <section id="wins" className="reveal">
           <Prompt n="05" cmd="make bench" />
           <h2>Results</h2>
           <div className="cards three">
@@ -134,7 +137,7 @@ export default function Page() {
           </div>
         </section>
 
-        <section id="postmortem">
+        <section id="postmortem" className="reveal">
           <Prompt n="06" cmd="cat postmortems/*.md" />
           <h2>A hard problem, solved</h2>
           <div className="pm">
@@ -147,7 +150,7 @@ export default function Page() {
           </div>
         </section>
 
-        <section id="projects">
+        <section id="projects" className="reveal">
           <Prompt n="07" cmd="ls ~/projects" />
           <h2>Projects</h2>
           <div className="card">
@@ -156,7 +159,7 @@ export default function Page() {
           </div>
         </section>
 
-        <section id="stack">
+        <section id="stack" className="reveal">
           <Prompt n="08" cmd="cat stack.txt" />
           <h2>Stack</h2>
           <div className="chips"><span>Typescript</span><span>Golang</span><span>{"{ }"} Java</span></div>
@@ -167,7 +170,7 @@ export default function Page() {
           </div>
         </section>
 
-        <section id="next">
+        <section id="next" className="reveal">
           <Prompt n="09" cmd="git checkout -b next" />
           <h2>What's next</h2>
           <div className="card nextc"><code>next</code><h3>Software Development Engineer</h3>
