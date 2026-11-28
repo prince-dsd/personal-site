@@ -42,7 +42,7 @@ export default function Page() {
           <div className="pc">~/prince $ whoami</div>
           <h1>Prince <span>Kumar</span></h1>
           <p className="tag">Full‑stack software engineer focused on backend and systems</p>
-          <p className="bio">He is a full-stack software engineer (Node.js/TypeScript) with ~7 years building B2B SaaS and streaming systems. He is experienced in backend architecture, performance tuning, distributed file sync, and CI/CD on cloud platforms.</p>
+          <p className="bio">He is a full-stack software engineer (Node.js/TypeScript/Java/Go) with ~7 years building B2B SaaS and streaming systems. He is experienced in backend architecture, performance tuning, distributed file sync, and CI/CD on cloud platforms.</p>
           <div className="links">{links.map((l, i) => <a key={i} href={l.href} target="_blank" rel="noreferrer">{l.label}</a>)}</div>
         </div>
 
@@ -180,9 +180,20 @@ export default function Page() {
         </section>
 
         <footer>
-          <div><b>Want a page like this?</b><p>Day, Weekday's AI recruiter, builds one after a short call on WhatsApp.</p>
-            <a href="https://wa.me/919008811889?text=Hey%20Day" target="_blank" rel="noreferrer">Get your own page →</a></div>
-          <small>made by Day · Weekday<br />updated 25 Nov 2026</small>
+          <div className="footer-cta">
+            <span className="footer-eyebrow">Have an opportunity or a project?</span>
+            <b>Let&apos;s chat on WhatsApp.</b>
+            <p>For roles, collaborations, or just a quick hello, send me a message directly.</p>
+            <a
+              className="whatsapp-cta"
+              href="https://wa.me/916239352779?text=Hey%20Prince"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Message Prince <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+          <small>made by Prince<br />updated 25 Nov 2026</small>
         </footer>
       </main>
     </>

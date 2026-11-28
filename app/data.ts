@@ -5,8 +5,6 @@ export const links = [
   { label: "LinkedIn", href: "https://www.linkedin.com/in/princekumar25" },
   { label: "princekumar21.netlify.app", href: "https://princekumar21.netlify.app/" },
   { label: "GitHub", href: "https://github.com/prince-dsd" },
-  { label: "LinkedIn", href: "https://linkedin.com/in/princekumar25" },
-  { label: "leetcode.com", href: "https://leetcode.com/u/me" },
   { label: "leetcode.com", href: "https://leetcode.com/u/me_prince" },
 ];
 
