@@ -18,10 +18,10 @@ export const repos = [
 ];
 
 export const work = [
-  { title: "Prince Kumar | Software Engineer", host: "princekumar21.netlify.app", href: "https://princekumar21.netlify.app/", img: "https://princekumar21.netlify.app/static/og-image-4c614d34a9f6ebbf766f06edc90c5c6b.png" },
+  { title: "Prince Kumar | Software Engineer", host: "princekumar21.netlify.app", href: "https://princekumar21.netlify.app/", img: "/personal-site.png" },
   { title: "freeCodeCamp.org", host: "freecodecamp.org", href: "https://www.freecodecamp.org/certification/fcc2163db96-0d51-4841-b167-5a70a0fefa9d/back-end-development-and-apis", img: "https://cdn.freecodecamp.org/platform/universal/fcc_meta_1920X1080-indigo.png" },
   { title: "LinuxFoundationX LFS101x Certificate | edX", host: "courses.edx.org", href: "https://courses.edx.org/certificates/ae7af7172cfb4fe180d3b9c956ac6bb3", img: "https://courses.edx.org/asset-v1:LinuxFoundationX+LFS101x+1T2017+type@asset+block@course_image.png" },
-  { title: "NPTEL Certificate NPTEL17CSAN.jpg", host: "nptel.ac.in", href: "https://nptel.ac.in/noc/E_Certificate/linkedin/noc17-cs06/NPTEL17CS0626620025AN.jpg", img: "" },
+  { title: "NPTEL Certificate NPTEL17CSAN.jpg", host: "nptel.ac.in", href: "https://nptel.ac.in/noc/E_Certificate/linkedin/noc17-cs06/NPTEL17CS0626620025AN.jpg", img: "/nptelcert.jpg" },
 ];
 
 export const career = [
