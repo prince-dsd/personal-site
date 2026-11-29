@@ -57,7 +57,7 @@ export default function Page() {
               <div><dt>company</dt><dd>91Squarefeet</dd></div>
               <div><dt>uptime</dt><dd>7 years</dd></div>
               <div><dt>location</dt><dd>Gurugram, India</dd></div>
-              <div><dt>edu</dt><dd>B.Tech Computer Science and Engineering, Lovely Professional University</dd></div>
+              <div><dt>edu</dt><dd>B.Tech Computer Science and Engineering, LPU</dd></div>
               <div><dt>stack</dt><dd>Typescript · Golang · Java</dd></div>
               <div><dt>github</dt><dd>@prince-dsd · 15 followers</dd></div>
             </dl>
