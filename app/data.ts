@@ -28,7 +28,7 @@ export const career = [
   { hash: "85fc9f8", head: true, title: "Software Engineer @ 91Squarefeet", body: "At 91Squarefeet he built distributed file storage and synchronization capabilities for large CAD files and reliability over unstable networks." },
   { hash: "d2cc751", title: "Product Engineer @ Stylumia Intelligence", body: "Worked as a product engineer (listed on his background)." },
   { hash: "59b510d", title: "Software Developer @ Velvet Video Remote", body: "Worked as a software developer (listed on his background)." },
-  { hash: "0000000", initial: true, title: "B.Tech Computer Science and Engineering, Lovely Professional University", body: "" },
+  { hash: "0000000", initial: true, title: "B.Tech Computer Science and Engineering, LPU", body: "" },
 ];
 
 export const bench = [
